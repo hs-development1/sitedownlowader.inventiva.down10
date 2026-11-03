@@ -1,0 +1,16 @@
+{
+  "version": "2.1.0",
+  "site": "https://famehero.com/new-campaign",
+  "captured_at": "2026-11-03T23:18:39.932419+00:00",
+  "pages": 10,
+  "entities": 53,
+  "assets": 21,
+  "page_types": {
+    "general": 3,
+    "negocio": 1,
+    "articulo": 6
+  },
+  "full_text_chunks": [
+    "textos/parte-0001.jsonl.gz"
+  ]
+}

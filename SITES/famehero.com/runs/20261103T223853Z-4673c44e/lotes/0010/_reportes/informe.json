@@ -1,0 +1,127 @@
+{
+  "sitio": "https://famehero.com/new-campaign",
+  "fecha": "2026-11-03T23:18:31.950056+00:00",
+  "paginas": [
+    "https://www.famehero.com/article-types",
+    "https://www.famehero.com/best",
+    "https://www.famehero.com/best-pr-agency",
+    "https://www.famehero.com/blog",
+    "https://www.famehero.com/blog/best-guest-posting-services",
+    "https://www.famehero.com/blog/best-haro-alternatives",
+    "https://www.famehero.com/blog/best-link-building-services-for-startups",
+    "https://www.famehero.com/blog/best-platforms-to-get-featured-in-the-media",
+    "https://www.famehero.com/blog/best-pr-agencies-for-small-businesses",
+    "https://www.famehero.com/blog/best-pr-agencies-for-startups"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 21,
+  "fotografias_descargadas": 13,
+  "bytes_fotografias": 5546916,
+  "recursos_pendientes": 49,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 5546916,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://famehero.com/assets/gradient_2-DgSXug8c.jpg",
+      "archivo": "recursos/b4/b4538bb1860f192d3601-gradient_2-DgSXug8c.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/og-default.png?v=1793747685131",
+      "archivo": "recursos/09/09658cccc3240663d70c-og-default.png"
+    },
+    {
+      "url": "https://www.famehero.com/og-default.png?v=1793747711218",
+      "archivo": "recursos/09/09658cccc3240663d70c-og-default.png"
+    },
+    {
+      "url": "https://www.famehero.com/og-default.png?v=1793747729421",
+      "archivo": "recursos/09/09658cccc3240663d70c-og-default.png"
+    },
+    {
+      "url": "https://www.famehero.com/logo.png?v=1793747729421",
+      "archivo": "recursos/4b/4b02dfbf27663227279e-logo.png"
+    },
+    {
+      "url": "https://famehero.com/blog/images/best-guest-posting-services/hero.jpg",
+      "archivo": "recursos/87/87ce144c6bce9e826a18-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/best-haro-alternatives/hero.jpg",
+      "archivo": "recursos/d3/d3c71781749e4dc86dad-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/best-link-building-services-for-startups/hero.jpg",
+      "archivo": "recursos/a5/a5b9e7c86cdf2a04d776-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/best-platforms-to-get-featured-in-the-media/hero.jpg",
+      "archivo": "recursos/3e/3e7b924c1101a5fec353-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/best-pr-agencies-for-small-businesses/hero.jpg",
+      "archivo": "recursos/d9/d97dc6566d488872a320-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/best-pr-agencies-for-startups/hero.jpg",
+      "archivo": "recursos/0f/0f364652f3bba2bdb478-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/best-pr-agency-alternatives/hero.jpg",
+      "archivo": "recursos/16/16077401e79246fe695d-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/cheapest-ways-to-get-featured-in-news-articles/hero.jpg",
+      "archivo": "recursos/d8/d813ef9b8de900b83572-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/how-to-get-featured-in-the-press-without-a-pr-agency/hero.jpg",
+      "archivo": "recursos/de/de7c2abf014a89ac171f-hero.jpg"
+    },
+    {
+      "url": "https://famehero.com/blog/images/pr-agency-vs-modern-alternatives/hero.jpg",
+      "archivo": "recursos/fe/fefdcb88e44fbb0a07d2-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/best-guest-posting-services/hero.jpg",
+      "archivo": "recursos/87/87ce144c6bce9e826a18-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/best-haro-alternatives/hero.jpg",
+      "archivo": "recursos/d3/d3c71781749e4dc86dad-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/best-link-building-services-for-startups/hero.jpg",
+      "archivo": "recursos/a5/a5b9e7c86cdf2a04d776-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/best-platforms-to-get-featured-in-the-media/hero.jpg",
+      "archivo": "recursos/3e/3e7b924c1101a5fec353-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/best-pr-agencies-for-small-businesses/hero.jpg",
+      "archivo": "recursos/d9/d97dc6566d488872a320-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/best-pr-agencies-for-startups/hero.jpg",
+      "archivo": "recursos/0f/0f364652f3bba2bdb478-hero.jpg"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://js.stripe.com/clover/stripe.js",
+    "https://js.stripe.com/v3/controller-ac39e67c5264543d9c04303242460b1c.html",
+    "https://js.stripe.com/v3/controller-with-preconnect-4360bce27eee0698f73df29cc08ff312.html",
+    "https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://us-assets.i.posthog.com/array/phc_Uy2E1nAviZdUSNi68Ay0gxh0Gp66NGJXnZsjDWs2vM1/config.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-1770K2JYLH"
+  ],
+  "errores": [],
+  "bytes": 6509146
+}
