@@ -1,0 +1,101 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T11:01:25.300727+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/comptia/cas-002/",
+    "https://www.examtopics.com/exams/comptia/cas-002/view/",
+    "https://www.examtopics.com/exams/comptia/cas-003/",
+    "https://www.examtopics.com/exams/comptia/cas-003/view/",
+    "https://www.examtopics.com/exams/comptia/cas-004/",
+    "https://www.examtopics.com/exams/comptia/cas-004/view/",
+    "https://www.examtopics.com/exams/comptia/cas-005/",
+    "https://www.examtopics.com/exams/comptia/cas-005/view/",
+    "https://www.examtopics.com/exams/comptia/clo-001/",
+    "https://www.examtopics.com/exams/comptia/clo-001/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 15,
+  "fotografias_descargadas": 15,
+  "bytes_fotografias": 1045478,
+  "recursos_pendientes": 63,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 1045478,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000300001.jpg",
+      "archivo": "recursos/b0/b0c5606a4042d8d76d0f-0000300001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000400001.jpg",
+      "archivo": "recursos/25/25bf2c4c13d71feaca5d-0000400001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000500001.png",
+      "archivo": "recursos/a4/a4b74f507e131f040db8-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000600001.png",
+      "archivo": "recursos/ec/ecc983e1ffd69dbf701d-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000700001.png",
+      "archivo": "recursos/a2/a21f75aaff55c5e95ca6-0000700001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000800001.jpg",
+      "archivo": "recursos/e8/e863e9a32154a04e1361-0000800001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000900001.jpg",
+      "archivo": "recursos/b7/b7026acca2ddfa728d85-0000900001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0000900005.png",
+      "archivo": "recursos/0f/0f674076e1bb700d9e6b-0000900005.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0001100001.png",
+      "archivo": "recursos/10/10f040665d409b549756-0001100001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04030/0001200001.png",
+      "archivo": "recursos/17/1747ce94927c075e8230-0001200001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04287/0000600002.png",
+      "archivo": "recursos/a0/a04c60bc8ebcd05df63b-0000600002.png"
+    },
+    {
+      "url": "https://img.examtopics.com/cas-005/image1.png",
+      "archivo": "recursos/b5/b53e9cbaba58cc0e9ed6-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/cas-005/image2.png",
+      "archivo": "recursos/96/96457d74ec08c186e669-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/cas-005/image3.png",
+      "archivo": "recursos/0a/0aaff12d3ce009b2a086-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/cas-005/image4.png",
+      "archivo": "recursos/31/314d74b3ad8d7db26ec8-image4.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1819545
+}
