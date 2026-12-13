@@ -1,0 +1,73 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T08:43:41.003056+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/androidatc/and-403/view/",
+    "https://www.examtopics.com/exams/anthropic/",
+    "https://www.examtopics.com/exams/anthropic/cca-f/",
+    "https://www.examtopics.com/exams/anthropic/cca-f/view/",
+    "https://www.examtopics.com/exams/anthropic/ccao-f/",
+    "https://www.examtopics.com/exams/anthropic/ccao-f/view/",
+    "https://www.examtopics.com/exams/anthropic/ccar-f/",
+    "https://www.examtopics.com/exams/anthropic/ccar-f/view/",
+    "https://www.examtopics.com/exams/anthropic/ccar-p/",
+    "https://www.examtopics.com/exams/anthropic/ccar-p/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 8,
+  "fotografias_descargadas": 8,
+  "bytes_fotografias": 1572195,
+  "recursos_pendientes": 56,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 1572195,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/ccar-p/image1.png",
+      "archivo": "recursos/31/313603771b9d91791fcb-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccar-p/image2.png",
+      "archivo": "recursos/b7/b793d5ef401d4f871263-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccar-p/image3.png",
+      "archivo": "recursos/66/66660b673358fa727685-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccar-p/image4.png",
+      "archivo": "recursos/37/374c62f6e0bc1e171f1a-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccar-p/image5.png",
+      "archivo": "recursos/65/65f1c1f0ef8196fc63cc-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccar-p/image6.png",
+      "archivo": "recursos/35/356f1e3f1278c5cd1a23-image6.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccar-p/image7.png",
+      "archivo": "recursos/28/28b8673c543b05219525-image7.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccar-p/image8.png",
+      "archivo": "recursos/3f/3f467d87f1b9a71ffd59-image8.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 2289285
+}
