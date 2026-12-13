@@ -1,0 +1,65 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T14:30:46.795389+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/huawei/h35-831-v1-0/view/",
+    "https://www.examtopics.com/exams/iaap/",
+    "https://www.examtopics.com/exams/iaap/cpacc/",
+    "https://www.examtopics.com/exams/iaap/cpacc/view/",
+    "https://www.examtopics.com/exams/iapp/",
+    "https://www.examtopics.com/exams/iapp/aigp/",
+    "https://www.examtopics.com/exams/iapp/aigp/view/",
+    "https://www.examtopics.com/exams/iapp/cipm/",
+    "https://www.examtopics.com/exams/iapp/cipm/view/",
+    "https://www.examtopics.com/exams/iapp/cipp-a/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 6,
+  "fotografias_descargadas": 6,
+  "bytes_fotografias": 1087461,
+  "recursos_pendientes": 54,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 1087461,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/h35-831-v1-0/image1.png",
+      "archivo": "recursos/7e/7eefa3081571642a5041-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h35-831-v1-0/image2.png",
+      "archivo": "recursos/69/692d3d448a752c97d9bf-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h35-831-v1-0/image3.png",
+      "archivo": "recursos/c1/c1d3d790a09afd4c8957-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h35-831-v1-0/image4.png",
+      "archivo": "recursos/c3/c335b66eca4d2d3dc5a4-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h35-831-v1-0/image5.png",
+      "archivo": "recursos/79/793f2251dd2df2cb9da4-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h35-831-v1-0/image6.png",
+      "archivo": "recursos/08/08676d171ebc39a4dd5c-image6.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1763455
+}
