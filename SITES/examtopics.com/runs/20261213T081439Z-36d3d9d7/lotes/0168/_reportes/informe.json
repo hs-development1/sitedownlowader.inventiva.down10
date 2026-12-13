@@ -1,0 +1,93 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T12:40:13.795130+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/fortinet/nse5-edr-5-0/view/",
+    "https://www.examtopics.com/exams/fortinet/nse5-fas-ad-26/",
+    "https://www.examtopics.com/exams/fortinet/nse5-fas-ad-26/view/",
+    "https://www.examtopics.com/exams/fortinet/nse5-faz-6-4/",
+    "https://www.examtopics.com/exams/fortinet/nse5-faz-6-4/view/",
+    "https://www.examtopics.com/exams/fortinet/nse5-faz-7-0/",
+    "https://www.examtopics.com/exams/fortinet/nse5-faz-7-0/view/",
+    "https://www.examtopics.com/exams/fortinet/nse5-faz-7-2/",
+    "https://www.examtopics.com/exams/fortinet/nse5-faz-7-2/view/",
+    "https://www.examtopics.com/exams/fortinet/nse5-fct-7-0/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 13,
+  "fotografias_descargadas": 13,
+  "bytes_fotografias": 3295569,
+  "recursos_pendientes": 61,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 3295569,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/nse5-edr-5-0/image1.png",
+      "archivo": "recursos/ce/ce890c5fc7e708b2262c-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-edr-5-0/image2.png",
+      "archivo": "recursos/56/56d4051ab53a2567fabb-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-edr-5-0/image3.png",
+      "archivo": "recursos/1e/1e2de1e38f39e7842bcb-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-fas-ad-26/image1.png",
+      "archivo": "recursos/43/439afcfc74dad7675786-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-fas-ad-26/image2.png",
+      "archivo": "recursos/1a/1ab575a8ae46cf159d10-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-fas-ad-26/image3.png",
+      "archivo": "recursos/ae/aeb4f111c95968848313-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-fas-ad-26/image4.png",
+      "archivo": "recursos/f3/f3acd4d086796269a051-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-fas-ad-26/image5.png",
+      "archivo": "recursos/04/0476b4d0b7e6b2e9c3fe-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-faz-6-4/image8.png",
+      "archivo": "recursos/3a/3a5ccc0f9b490b025b57-image8.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-faz-7-0/image1.png",
+      "archivo": "recursos/cb/cbe1317c661d54dd693f-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-faz-7-2/image1.png",
+      "archivo": "recursos/8b/8b9c72cd378f03dc285f-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-faz-7-2/image2.png",
+      "archivo": "recursos/46/46bd22e36eb5bf464785-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse5-faz-7-2/image3.png",
+      "archivo": "recursos/c4/c43809be98fde0422310-image3.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 4073665
+}
